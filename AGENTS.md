@@ -1,0 +1,12 @@
+# Instructions for work on VRET-Experiment
+
+Read the audit, installation guide, validation protocol and changelog first. The target is **PICO Neo3 Pro Eye**, standalone Android. This is a preserved project. Do not rebuild it from a template.
+
+- Require explicit approval for any change to conditions, trial order, instructions, duration, inter-stimulus gaps, calibration, stimulus properties, lighting, camera, environment, AOIs or collection logic. Document the scientific consequence before modifying code.
+- Preserve GUIDs, paths, import settings and paired `.meta` files. Do not resave scenes, optimise stimuli, regenerate the manifest or upgrade Unity, packages or XR SDKs automatically. Do not run a newer Editor on this baseline.
+- Treat PICO capabilities, Tobii callbacks, optional Ocumen and actual logs separately. Ocumen must be purchased and licensed separately. Never embed keys or infer access. Do not fabricate participant data, validation results or sample rates. A hit, frame, callback and gaze sample are not fixations. Measure effective recording frequency from distinct source times.
+- Preserve units, coordinate frames, time bases, null conventions and file compatibility. Version any approved output change and provide a migration test. Missing data are not zeros.
+- Keep human data and device identifiers outside Git, including screenshots, crash dumps and test fixtures. Use explicit synthetic inputs. Do not upload held assets, reconstructed personal paths, local SDKs, licences, cloud identifiers or secrets. Do not bypass ignore rules. Do not authorise external writes or push without owner approval.
+- Use UK English. Maintain concise change records in CHANGELOG.md and update affected docs and tests. Keep small, traceable commits. Use `main` only for reviewed baselines. Do not force-push, rewrite history or create speculative branches.
+- Before a commit inspect the staged diff, secret and path risks, asset rights, GUIDs and LFS objects. Run `python3 tools/check_source.py` and, with approved dependencies, `--full --sdk`. This checks the frozen baseline; for intended source changes review and version inventory deltas separately. Run available software tests before committing. Clearly report unavailable tests, limitations and anything not verified physically.
+- Stop on evidence of committed participant data or secrets. Keep conflict resolution local and preserve user work. Report the affected category without printing the secret.

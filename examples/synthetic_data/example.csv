@@ -1,0 +1,7 @@
+Session_ID,Trial_ID,Stimulus_ID,Timestamp,Frame_ID,Event_Type,Gaze_Valid,AOI_ID,Hit_Object
+SIM_ONLY,T0,MOCK,0,1,onset,,,
+SIM_ONLY,T0,MOCK,10000,2,sample,1,DEMO_BOX,BOX
+SIM_ONLY,T0,MOCK,10000,3,sample,1,DEMO_BOX,BOX
+SIM_ONLY,T0,MOCK,20000,4,sample,1,,NONE
+SIM_ONLY,T0,MOCK,30000,5,sample,0,,
+SIM_ONLY,T0,MOCK,40000,6,offset,,,
