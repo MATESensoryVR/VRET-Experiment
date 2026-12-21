@@ -4,7 +4,14 @@
 
 The original project and a separate pre-edit snapshot are preserved. The prepared working tree already contains the baseline scenes, vendor samples and models. A **Git clone alone is incomplete**: it omits licensed or unreviewed content, machine state and the two external SDKs. Do not start Unity until the checks below pass. Never import an incomplete scene and save over the original.
 
-Use Git, Git LFS and Python 3.10 or later. For a future approved clone, copy the private URL from the owner. No remote has been created by this import. From the project root:
+Use Git, Git LFS and Python 3.10 or later. Clone the public baseline and enter its root:
+
+```sh
+git clone https://github.com/MATESensoryVR/VRET-Experiment.git
+cd VRET-Experiment
+```
+
+If you already have the repository, start here from its root:
 
 ```sh
 git lfs install --local

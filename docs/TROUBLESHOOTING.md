@@ -10,7 +10,7 @@
 | No eye data or unexpected highlighting | Check exact headset model, calibration, runtime permission, PXR loader, rig bindings, input source and fallback modes. Confirm whether the selected API needs separate Ocumen access. Colour feedback is not a sample export. |
 | Tracking fails after sleep | Stop that test. Record the interruption and investigate firmware/SDK recovery on a bench unit. Recheck calibration and data continuity; do not merge sessions silently. |
 | No CSV or fixation file | No verified study writer or classifier was found. Do not infer metrics from highlight transitions, polling rate or frame counts. |
-| LFS pull fails or upload is blocked | Verify the authorised origin, access rights, bandwidth and stored objects. This local import has no GitHub remote. Never bypass safeguards, force-push or add a binary as text. |
+| LFS pull fails or upload is blocked | Verify the origin is `https://github.com/MATESensoryVR/VRET-Experiment.git`, then check access rights, bandwidth and stored objects. Never bypass safeguards, force-push or add a binary as text. |
 | A credential or participant file appears | Stop before any push. Keep evidence private. Notify the responsible custodian, revoke any exposed key through the owner and resolve any history exposure before proceeding. Never paste secrets into a ticket. |
 
 For a support request use synthetic input, a minimal error description and version numbers. Remove usernames, paths, identifiers, private logs, screenshots and licence details. If a rights-held file is missing, obtain it from its authorised source rather than another repository.

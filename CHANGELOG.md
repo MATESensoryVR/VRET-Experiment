@@ -1,6 +1,10 @@
 # Change record
 
-## Unreleased | 21 December 2026
+## Public baseline | 21 December 2026
+
+Documented the public GitHub destination and Unity template attribution. The public subset excludes the vendor demonstration and other local-only research assets. The publication changes documentation only; the Unity files, SDK pins and data exclusions are unchanged.
+
+## Initial local import | 21 December 2026
 
 Prepared a source-derived local Git working tree for PICO Neo3 Pro Eye. Preserved all Unity source GUIDs, scenes, scripts, textures, materials, animation, build-scene choices and experimental behaviour. The original source is unchanged.
 

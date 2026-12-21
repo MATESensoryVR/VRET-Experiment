@@ -1,6 +1,6 @@
 # VRET: Virtual Reality Eye Tracking for Immersive Sensory Research
 
-**Target: PICO Neo3 Pro Eye, standalone Android.** This is a preserved Unity prototype for sensory and consumer research. The current build opens a modified Tobii interaction example. It is not a validated experiment, a recreation of a published protocol or an established recording pipeline.
+**Target: PICO Neo3 Pro Eye, standalone Android.** This public repository contains the configuration, documentation and verification tools for a preserved Unity prototype. **It cannot be built from a clone alone.** The original project selects a modified Tobii example that is not distributed here. It is not a validated experiment, a recreation of a published protocol or an established recording pipeline.
 
 **Tobii Ocumen must be purchased and licensed separately.** No Ocumen entitlement, key, recording or paid SDK is distributed here. The ordinary Tobii XR package reference does not establish access to advanced signals. See [licensing and hardware](docs/HARDWARE_REQUIREMENTS.md).
 
@@ -31,7 +31,11 @@ The manifest selects XR Management 4.4.0, OpenXR 1.14.0, XR Interaction Toolkit 
 
 `Assets/` retains Unity assets and GUIDs, `Packages/` holds the manifest and lock, and `ProjectSettings/` holds the Editor and player configuration. `docs/` contains the reports and [file inventory](docs/SOURCE_INVENTORY.tsv); `tools/` checks and restores the baseline. `LocalSDKs/` is a private, ignored location, not a package distribution. `.github/` contains the review checklist.
 
-Keep real participant data, raw gaze, consent, signing files and credentials **outside this repository**, even if access is private. Do not attach real data to issues, logs, screenshots or pull requests. Check rights before sharing any source asset. Changes and proposed milestones are in the [changelog](CHANGELOG.md). No licence, ownership or authorship is assigned here.
+Keep real participant data, raw gaze, consent, signing files and credentials **outside this repository**, even if access is private. Do not attach real data to issues, logs, screenshots or pull requests. Check rights before sharing any source asset. Changes and proposed milestones are in the [changelog](CHANGELOG.md). No project-wide licence, ownership or authorship is assigned here.
+
+## Third-party notice
+
+**com.unity.template.vr copyright © 2023 Unity Technologies** (version 6.0.2). The Unity template components are licensed under the [Unity Companion License for Unity-dependent projects](https://unity.com/legal/licenses/unity-companion-license). They are supplied as is, without warranties. Retain the Unity notice and applicable terms. This notice covers Unity content, not the entire repository. The [original template package](https://download.packages.unity.com/com.unity.template.vr/-/com.unity.template.vr-6.0.2.tgz) contains the upstream notice.
 
 ## Affiliation and citation
 
